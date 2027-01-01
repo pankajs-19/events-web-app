@@ -124,12 +124,13 @@ export function UpcomingEventsCard({
     setScrollX(x);
   };
 
+  const horizontalEdge = isWideLayout ? Spacing.lg : Spacing.md;
   const containerPositionStyle = [
     styles.outerContainer,
     {
       bottom: bottomOffset,
-      left: isWideLayout && hasLeftSidebar ? SIDEBAR_WIDTH + Spacing.xxl : Spacing.lg,
-      right: Spacing.lg,
+      left: isWideLayout && hasLeftSidebar ? SIDEBAR_WIDTH + Spacing.xxl : horizontalEdge,
+      right: horizontalEdge,
     },
   ];
 
@@ -348,7 +349,10 @@ export function UpcomingEventsCard({
           {events.map((event) => {
             const isSaved = Boolean(savedIds[event.id]);
             return (
-              <View key={event.id} style={styles.posterCard}>
+              <View
+                key={event.id}
+                style={[styles.posterCard, !isWideLayout && styles.posterCardCompact]}
+              >
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel={`View event ${event.title}`}
@@ -571,6 +575,10 @@ const styles = StyleSheet.create({
     backgroundColor: Palette.obsidianSoft,
     position: 'relative',
     ...Elevation.card,
+  },
+  posterCardCompact: {
+    width: 184,
+    height: 172,
   },
   fillPressable: {
     width: '100%',

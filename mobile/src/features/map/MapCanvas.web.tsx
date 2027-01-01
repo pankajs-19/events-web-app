@@ -33,6 +33,16 @@ function ensureCustomStylesheet() {
     document.head.appendChild(style);
   }
   style.textContent = `
+    html, body, #root {
+      width: 100%;
+      max-width: 100%;
+      height: 100%;
+      height: 100dvh;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      overscroll-behavior: none;
+    }
     @keyframes mapExplorerPulse {
       0% { transform: scale(0.75); opacity: 0.72; }
       70% { transform: scale(2.2); opacity: 0; }
@@ -76,7 +86,7 @@ function createEventIconMarkerElement(
   const size = isSelected ? 48 : 42;
   const host = document.createElement('div');
   host.className = 'map-marker-host';
-  host.style.position = 'relative';
+  // Do NOT set position: relative here — MapLibre's .maplibregl-marker requires position: absolute; top: 0; left: 0.
   host.style.cursor = 'pointer';
   host.style.zIndex = isSelected ? '38' : '12';
   host.style.fontFamily =
@@ -379,7 +389,8 @@ function createUserLocationElement(): HTMLDivElement {
   ensureCustomStylesheet();
 
   const wrapper = document.createElement('div');
-  wrapper.style.position = 'relative';
+  // Do NOT set position: relative here — MapLibre's .maplibregl-marker requires position: absolute; top: 0; left: 0.
+  wrapper.style.zIndex = '25';
   wrapper.style.display = 'flex';
   wrapper.style.flexDirection = 'column';
   wrapper.style.alignItems = 'center';
@@ -557,19 +568,20 @@ export const MapCanvas = forwardRef<MapCanvasHandle, MapCanvasProps>(function Ma
     });
 
     map.on('click', (event: MapMouseEvent) => {
+      if (event.originalEvent.button !== 0) return;
       callbacksRef.current.onMapPress?.({
         latitude: event.lngLat.lat,
         longitude: event.lngLat.lng,
       });
     });
 
-    map.on('contextmenu', (event: MapMouseEvent) => {
-      event.preventDefault();
-      callbacksRef.current.onMapLongPress?.({
-        latitude: event.lngLat.lat,
-        longitude: event.lngLat.lng,
-      });
-    });
+    const handleWindowResize = () => {
+      map.resize();
+    };
+    if (typeof window !== 'undefined') {
+      window.addEventListener('resize', handleWindowResize);
+      window.addEventListener('orientationchange', handleWindowResize);
+    }
 
     const resizeObserver =
       typeof ResizeObserver !== 'undefined'
@@ -580,6 +592,10 @@ export const MapCanvas = forwardRef<MapCanvasHandle, MapCanvasProps>(function Ma
     resizeObserver?.observe(container);
 
     return () => {
+      if (typeof window !== 'undefined') {
+        window.removeEventListener('resize', handleWindowResize);
+        window.removeEventListener('orientationchange', handleWindowResize);
+      }
       resizeObserver?.disconnect();
       markerInstancesRef.current.forEach((m) => m.remove());
       markerInstancesRef.current = [];
@@ -631,7 +647,11 @@ export const MapCanvas = forwardRef<MapCanvasHandle, MapCanvasProps>(function Ma
           .addTo(map);
       }
 
-      return new MapLibreMarker({ element, anchor: 'bottom' })
+      return new MapLibreMarker({
+        element,
+        anchor: 'bottom',
+        offset: [0, isSelected ? 5 : 3],
+      })
         .setLngLat([marker.coordinates.longitude, marker.coordinates.latitude])
         .addTo(map);
     });
@@ -658,7 +678,13 @@ export const MapCanvas = forwardRef<MapCanvasHandle, MapCanvasProps>(function Ma
     <View style={styles.container}>
       <div
         ref={containerRef}
-        style={{ width: '100%', height: '100%', position: 'relative' }}
+        style={{
+          position: 'absolute',
+          inset: 0,
+          width: '100%',
+          height: '100%',
+          overflow: 'hidden',
+        }}
       />
     </View>
   );
@@ -667,7 +693,9 @@ export const MapCanvas = forwardRef<MapCanvasHandle, MapCanvasProps>(function Ma
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+    position: 'relative',
     width: '100%',
     height: '100%',
+    overflow: 'hidden',
   },
 });

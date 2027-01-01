@@ -1,0 +1,25 @@
+{
+  "name": "Map Explorer",
+  "short_name": "Map Explorer",
+  "description": "Discover curated cafes, local spots, and upcoming events on an interactive vector map.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#EFEDE8",
+  "background_color": "#EFEDE8",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

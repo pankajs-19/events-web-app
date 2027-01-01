@@ -53,7 +53,7 @@ export function useUserLocation(
     try {
       const subscription = await Location.watchPositionAsync(
         {
-          accuracy: Location.Accuracy.Balanced,
+          accuracy: Location.Accuracy.High,
           distanceInterval: 10,
           timeInterval: 5000,
         },
@@ -96,7 +96,7 @@ export function useUserLocation(
       }
 
       const position = await Location.getCurrentPositionAsync({
-        accuracy: Location.Accuracy.Balanced,
+        accuracy: Location.Accuracy.High,
       });
 
       if (!mountedRef.current) return null;

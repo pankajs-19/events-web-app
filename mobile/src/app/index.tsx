@@ -152,7 +152,7 @@ export default function MapExplorerScreen() {
       const hasEventDetail = overrides?.hasEventDetail ?? Boolean(selectedEvent);
       const eventsMinimized = overrides?.eventsMinimized ?? isEventsMinimized;
 
-      const top = insets.top + 72;
+      const top = isWideLayout ? insets.top + 72 : insets.top + 116;
 
       if (isWideLayout) {
         const left = hasSidebar ? SIDEBAR_WIDTH + 32 : 24;
@@ -183,7 +183,7 @@ export default function MapExplorerScreen() {
     [insets.top, isEventsMinimized, isWideLayout, selectedEvent, selectedPlace, windowHeight]
   );
 
-  // By default on startup, frame the map symmetrically over all upcoming event pins (not user location)
+  // By default on startup, frame the map symmetrically over all upcoming event pins
   useEffect(() => {
     if (hasFittedInitialEventsRef.current || UPCOMING_EVENTS.length === 0) return;
     hasFittedInitialEventsRef.current = true;
@@ -241,6 +241,18 @@ export default function MapExplorerScreen() {
     [getOverviewPadding]
   );
 
+  const focusPlaceOnMap = useCallback(
+    (place: PlaceResult) => {
+      mapRef.current?.flyTo({
+        center: place.coordinates,
+        zoom: FOCUSED_PLACE_ZOOM,
+        padding: getVisibleMapPadding({ hasSidebar: true }),
+        durationMs: 650,
+      });
+    },
+    [getVisibleMapPadding]
+  );
+
   const runSearchAndPlotAll = useCallback(
     async (term: string) => {
       const trimmed = term.trim();
@@ -251,15 +263,16 @@ export default function MapExplorerScreen() {
 
       const items = await searchImmediate(trimmed);
       if (items.length > 0) {
+        setSelectedEvent(null);
         setPlottedPlaces(items);
         setSelectedPlace(items[0]);
-        fitAllPlaces(items);
+        focusPlaceOnMap(items[0]);
         void recordRecentPlace(items[0]);
       } else {
         showNotice(`No spots found for "${trimmed}".`);
       }
     },
-    [fitAllPlaces, recordRecentPlace, searchImmediate, showNotice]
+    [focusPlaceOnMap, recordRecentPlace, searchImmediate, showNotice]
   );
 
   const handleSubmitSearch = useCallback(() => {
@@ -276,11 +289,13 @@ export default function MapExplorerScreen() {
 
   const handleSelectPlaceFromList = useCallback(
     (place: PlaceResult) => {
+      setSelectedEvent(null);
       setSelectedPlace(place);
       setIsSearchFocused(false);
+      focusPlaceOnMap(place);
       void recordRecentPlace(place);
     },
-    [recordRecentPlace]
+    [focusPlaceOnMap, recordRecentPlace]
   );
 
   // Clicking an upcoming event shows its description card AND centers its pin in the visible map area
@@ -453,10 +468,12 @@ export default function MapExplorerScreen() {
       }
       const place = allPlacesById.get(markerId);
       if (place) {
+        setSelectedEvent(null);
         setSelectedPlace(place);
+        focusPlaceOnMap(place);
       }
     },
-    [allPlacesById, eventsById, handleSelectEvent]
+    [allPlacesById, eventsById, focusPlaceOnMap, handleSelectEvent]
   );
 
   const activeIndex = useMemo(() => {
@@ -464,13 +481,16 @@ export default function MapExplorerScreen() {
     return plottedPlaces.findIndex((item) => item.id === selectedPlace.id);
   }, [plottedPlaces, selectedPlace]);
 
-  // Navigate between pins via arrows or rank strip WITHOUT zooming in — stays in overview
+  // Automatically focus the map on the newly selected place when navigating via rank strip or arrows
   const handleSelectPlottedIndex = useCallback(
     (index: number) => {
       if (index < 0 || index >= plottedPlaces.length) return;
-      setSelectedPlace(plottedPlaces[index]);
+      const nextPlace = plottedPlaces[index];
+      setSelectedEvent(null);
+      setSelectedPlace(nextPlace);
+      focusPlaceOnMap(nextPlace);
     },
-    [plottedPlaces]
+    [focusPlaceOnMap, plottedPlaces]
   );
 
   const handleCyclePlace = useCallback(
@@ -478,30 +498,29 @@ export default function MapExplorerScreen() {
       if (plottedPlaces.length === 0) return;
       const baseIndex = activeIndex >= 0 ? activeIndex : 0;
       const nextIndex = (baseIndex + direction + plottedPlaces.length) % plottedPlaces.length;
-      setSelectedPlace(plottedPlaces[nextIndex]);
+      const nextPlace = plottedPlaces[nextIndex];
+      setSelectedEvent(null);
+      setSelectedPlace(nextPlace);
+      focusPlaceOnMap(nextPlace);
     },
-    [activeIndex, plottedPlaces]
+    [activeIndex, focusPlaceOnMap, plottedPlaces]
   );
 
   const placeActions = useMemo(() => {
     if (!selectedPlace) return [];
     return createPlaceActionsForPlace(selectedPlace, {
-      onCenterPlace: (place) => {
-        mapRef.current?.flyTo({
-          center: place.coordinates,
-          zoom: FOCUSED_PLACE_ZOOM,
-          padding: getVisibleMapPadding({ hasSidebar: true }),
-        });
-      },
+      onCenterPlace: focusPlaceOnMap,
       onPlaceholderAction: (actionLabel, place) => {
         showNotice(`${actionLabel} for "${place.name}" — ready to connect next.`);
       },
     });
-  }, [getVisibleMapPadding, selectedPlace, showNotice]);
+  }, [focusPlaceOnMap, selectedPlace, showNotice]);
 
-  const topBarOffset = insets.top + Spacing.lg;
+  const topBarOffset = insets.top + (isWideLayout ? Spacing.lg : Spacing.md);
   const sidebarTopOffset = topBarOffset + 52 + Spacing.md;
-  const controlsBottomOffset = Math.max(insets.bottom, Spacing.lg) + 34;
+  const controlsOffset = isWideLayout
+    ? Math.max(insets.bottom, Spacing.lg) + 34
+    : topBarOffset + 52 + Spacing.sm;
   const trayBottomOffset = Math.max(insets.bottom, Spacing.md);
   const aboveTrayOffset = trayBottomOffset + NAVIGATION_TRAY_HEIGHT + 10;
   const showBottomDeck = isWideLayout || !selectedPlace;
@@ -566,10 +585,10 @@ export default function MapExplorerScreen() {
         />
       </View>
 
-      {/* Unified Frosted Glass Map Dock (Bottom-Right) */}
+      {/* Unified Frosted Glass Map Dock (Top-Right on compact mobile, Bottom-Right on wide desktop) */}
       <MapControls
-        position="bottom-right"
-        offset={controlsBottomOffset}
+        position={isWideLayout ? 'bottom-right' : 'top-right'}
+        offset={controlsOffset}
         isLocating={isLocating}
         hasUserLocation={Boolean(userLocation)}
         showCompassReset={Math.abs(viewport.bearing) > 2 || viewport.pitch > 2}
@@ -689,6 +708,10 @@ export default function MapExplorerScreen() {
 const styles = StyleSheet.create({
   screen: {
     flex: 1,
+    position: 'relative',
+    width: '100%',
+    height: '100%',
+    overflow: 'hidden',
     backgroundColor: '#EFEDE8',
   },
   topOverlay: {

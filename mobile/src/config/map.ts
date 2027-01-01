@@ -15,7 +15,7 @@ export const USER_LOCATION_ZOOM = 14.5;
 
 /**
  * 100% free, open-source vector map styles hosted by OpenFreeMap (OpenStreetMap data).
- * Positron is the default canvas so venue pills and photography stand out cleanly.
+ * Bright is the default canvas for crisp, high-contrast roads and landmarks.
  */
 export const MAP_STYLES: Record<MapStyleId, MapStyleOption> = {
   positron: {
@@ -53,13 +53,13 @@ export const MAP_STYLES: Record<MapStyleId, MapStyleOption> = {
 };
 
 export const MAP_STYLE_LIST: MapStyleOption[] = [
+  MAP_STYLES.bright,
   MAP_STYLES.positron,
   MAP_STYLES.liberty,
-  MAP_STYLES.bright,
   MAP_STYLES.dark,
 ];
 
-export const DEFAULT_MAP_STYLE_ID: MapStyleId = 'positron';
+export const DEFAULT_MAP_STYLE_ID: MapStyleId = 'bright';
 
 /**
  * Editorial discovery prompts shown inside the search panel (replaces Google-style top chips).

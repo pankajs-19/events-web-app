@@ -1,0 +1,348 @@
+{
+  "query_id": "32ec7b84-0d43-487c-b155-8329b045feec",
+  "city": "Chennai",
+  "venues": [
+    {
+      "name": "Writer’s Café",
+      "address": "98, Peter's Rd, Gopalapuram, Chennai, Tamil Nadu 600086, India",
+      "rank": 1,
+      "description": "A cafe in Gopalapuram sought out for its serene ambiance, European cafe cuisine, great coffee, and free Wi-Fi.",
+      "lat": 13.054132,
+      "long": 80.25747439999999,
+      "rating": 4.3,
+      "category": "cafe",
+      "tags": [
+        "chill",
+        "cafe",
+        "free wifi"
+      ],
+      "geocode_precision": "ROOFTOP",
+      "place_id": "ChIJMSXtKj9mUjoRMVUBdQ_gL7k",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Writer%E2%80%99s+Caf%C3%A9%2C+98%2C+Peter%27s+Rd%2C+Gopalapuram%2C+Chennai%2C+Tamil+Nadu+600086%2C+India&query_place_id=ChIJMSXtKj9mUjoRMVUBdQ_gL7k",
+      "source_urls": [
+        "https://www.treebo.com/blog/places-to-hangout-in-chennai"
+      ],
+      "price_level": "INR 450 for two",
+      "opening_hours": "Monday: 9:00 AM – 10:00 PM | Tuesday: 9:00 AM – 10:00 PM | Wednesday: 9:00 AM – 10:00 PM | Thursday: 9:00 AM – 10:00 PM | Friday: 9:00 AM – 11:00 PM | Saturday: 9:00 AM – 11:00 PM | Sunday: 9:00 AM – 11:00 PM",
+      "phone": "089258 44029",
+      "pros": [
+        "Serene ambiance",
+        "Free Wi-Fi",
+        "Great coffee",
+        "Affordable prices for a cafe",
+        "Cozy, pleasant ambience and decent seating",
+        "Friendly and attentive service",
+        "Good cold chocolate, pesto, and crispy chicken bites"
+      ],
+      "cons": [
+        "Inconsistent food quality (salty shake, undercooked pies, watery mac and cheese)",
+        "Slow food preparation time",
+        "Small portion for the price on some items (e.g., ₹400 lasagna)"
+      ],
+      "images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqiN65_AoYKgSKRS7xwhk5yD-U77Zcv7ghtw_d0QWYc8CDDzMQZ0Xd0cRt4BAPrE0-TuAw8LxohWlDh-SbN72-lOpUJ-ZhlquHLJxfnO64v_Ss0_x9Ivqtne_NAq3EKT5iQVU6vvzzC_g=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WiNPMnduhbMsP-AsSgf29KJMPR0Nm8Zdp-bOMo2iRpwtEeDqILs0rdI2MzztAqdCavgT6e-UC7G9QXeuBi-FGSs-SFCR_PErXjWAYlLCdHIpdOPytNkDFIhZ5djaE9r-0h9vQRfUA=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjKKnL4OTWxsJgkLNGlTyBgAiokxEm1kRoblOdMBYroCaU9m0p4hA8HS-wUT3uYNx8tM1u7FkkEEhgkZg9RAuGedhe5LQ7KFMCCG76Xj9pwulsUuze9ik8zQdQ-g3yq2NS-I1PKh6Gk1sqY=s4800-w800"
+      ],
+      "reviews": [
+        {
+          "name": "Sameena",
+          "stars": "1",
+          "description": "Horrible food, no taste nothing, they don’t know how to cook at all. Ordered lotus biscoff shake and it had so much salt like literally all i can taste is salt. Plus the mac and cheese , hardly any cheese , only cream and sauce and also their pies they have launched for Christmas. Nothing special. Just an undercooked piece of puff pastry with a basic sauce like the pasta sauce. Very average. Everything either tastes bland or tastes the same. Rather go to a better place.\nHave some proper food."
+        },
+        {
+          "name": "Kadhir Parani",
+          "stars": "5",
+          "description": "Visited the writers cafe today, tried their flammkuchen four cheese with chicken salami, aglio e olio pasta, viral cold chocolate and thier blueberry cheesecake. The food was alright no complaints. Best thing about this place is it’s pretty affordable for a cafe and has a pleasant space. Overall you can definitely give this place a try."
+        },
+        {
+          "name": "Mitu",
+          "stars": "4",
+          "description": "Tried their pesto, crispy chicken bites and cold chocolate. All three were pretty good, and the portion sizes were just right for the price. The seating was decent too. Overall, a good experience!"
+        },
+        {
+          "name": "Mohammed Tanzeer Shaveez",
+          "stars": "1",
+          "description": "I am genuinely appalled by the food I received, particularly given the amount of time it took to prepare. What arrived was nowhere close to what one would reasonably expect at these prices—or, frankly, from a restaurant presenting itself as capable of Italian-inspired cuisine.\n\nLet’s begin with the ₹400 lasagna. A single-layered portion for that price would already require the execution to justify it, but what I received was profoundly disappointing. The lasagna was inexplicably sweet, virtually devoid of cheese, and appeared to consist primarily of bland chicken gravy sandwiched between flat pasta sheets that were not even properly cooked. There was none of the richness, depth, seasoning, béchamel, cheese, or structural integrity one expects from a well-made lasagna. It bore very little resemblance to the dish depicted in the restaurant’s own photographs.\n\nHaving lived in Europe and having Italian friends who take their cuisine seriously, I found this particularly difficult to comprehend. I appreciate that restaurants may interpret dishes differently, but there is a considerable difference between putting an individual spin on a classic and serving something that barely resembles the dish it claims to be.\n\nThen came the Mac & Cheese, priced at nearly ₹300. The name itself promises something indulgent and cheese-forward, yet the actual dish contained remarkably little cheese. The sauce lacked the creamy, emulsified texture expected of a proper mac and cheese; instead, it had an oddly thick, almost chutney-like consistency that seemed to have been diluted with water. The flavour was equally underwhelming—bland, flat and completely lacking the richness that makes this dish worthwhile. I genuinely found myself wondering why it had been served in that state.\n\nAnd finally, the ₹220 Peri Peri Fries. I had high expectations, but they were brutally dismantled by what arrived: soggy fries saturated with what seemed less like peri-peri seasoning and more like peri-peri-flavoured liquid. Fries should have crispness, seasoning and texture. These had none of the three. By the time they reached me, they were limp and thoroughly compromised.\n\nWhat makes this experience even more frustrating is the combination of price, preparation time and execution. If a restaurant charges a premium and takes considerable time to prepare its food, there should be a corresponding level of care and attention to detail. Unfortunately, I found very little evidence of either.\n\nI have come to the unfortunate conclusion that finding genuinely good Italian food in Chennai remains surprisingly difficult. This experience certainly did nothing to challenge that perception. Perhaps many customers are perfectly satisfied with this style of preparation, but having experienced Italian food in Europe, I find it difficult to understand how these dishes can be presented as convincing representations of Italian cuisine.\n\nMy breakfast expectations were not merely disappointed—they were completely smothered.\n\nIn one sentence: expensive, poorly executed, poorly textured and fundamentally disappointing food that I have absolutely no intention of ordering again.\n\nNever again."
+        },
+        {
+          "name": "Rohit Jacob",
+          "stars": "5",
+          "description": "Really loved the experience at Writers Cafe! Great food, cozy ambience, and a calm, welcoming vibe. The service was friendly and attentive, making it a perfect spot to relax, catch up, or spend some quiet time."
+        }
+      ]
+    },
+    {
+      "name": "This Is Tea",
+      "address": "No.21, Natwest Arcade, 4th Main Rd, near Rammiyam Super Market, Velachery West, AGS Colony, Velachery, Chennai, Tamil Nadu 600042, India",
+      "rank": 2,
+      "description": "A cafe offering automated hot teas, coffee, and Chef's Special bites.",
+      "lat": 12.9784697,
+      "long": 80.21239299999999,
+      "rating": 3.6,
+      "category": "cafe",
+      "tags": [
+        "near vit chennai",
+        "cafe",
+        "budget-friendly"
+      ],
+      "geocode_precision": "ROOFTOP",
+      "place_id": "ChIJVZ37TL1dUjoR6DTL1bUVanI",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=This+Is+Tea%2C+No.21%2C+Natwest+Arcade%2C+4th+Main+Rd%2C+near+Rammiyam+Super+Market%2C+Velachery+West%2C+AGS+Colony%2C+Velachery%2C+Chennai%2C+Tamil+Nadu+600042%2C+India&query_place_id=ChIJVZ37TL1dUjoR6DTL1bUVanI",
+      "source_urls": [
+        "https://www.instagram.com/popular/cafes-near-vit-chennai"
+      ],
+      "price_level": "budget-friendly",
+      "opening_hours": "Monday: 8:00 AM – 10:00 PM | Tuesday: 8:00 AM – 10:00 PM | Wednesday: 8:00 AM – 10:00 PM | Thursday: 8:00 AM – 10:00 PM | Friday: 8:00 AM – 10:00 PM | Saturday: 8:00 AM – 10:00 PM | Sunday: 8:00 AM – 10:00 PM",
+      "phone": "095979 22260",
+      "pros": [
+        "4.7-star rating",
+        "Good variety of veg and non-veg bites and beverages",
+        "Tasty veg momos, cinnamon twist, and special tea",
+        "Nominal rates and courteous service",
+        "Hot flask parcel tea facility available"
+      ],
+      "cons": [
+        "Poorly made coffee and lemon tea with honey"
+      ],
+      "images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WiVuSAd1MwcZ9Vj1tMs4UyREXQFwTZ1P3tRrbHBidL318_m4b_6smx0lvDe3epIPqZh5LrlonYitqJ0SQmagUwwi3OruRutqRn3IJZgREJuJa5lqCcMwa73IRXk67EiEvnet32o_g=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSXsAgoNd4OfjEiKNo0E0q2pl2N0c7uBZPfkobE2BJOjw8BMkKpTDQOM_6FVYedjIDNCpuP7It1Ny4u_A5ojtJzJWZpvMHyD99HjDiWaiJGZD-ox3hqUhnRRr7IFaaW5R7EyFb9w=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3-zSxLBVFCn8KwmhG82MvMuRLl5mYLJTX9zcZXyAZHro5TxOIamGtqMycwjjHc4LsulWrE3DyU5b-wfG0mxQp-sUVlXJnF-mIGbHiTNpucpmWpwfZrz07ERM6ikjCFj-kJ3HGsg=s4800-w800"
+      ],
+      "reviews": [
+        {
+          "name": "JK ARUNKUMAR",
+          "stars": "5",
+          "description": "This is a very new tea shop near my home at Velachery AGS colony. I tried veg momos, cinnamon twist and special tea. All tasted good. The first time I ate a Cinnamon twist. Also there are a variety of veg and nonveg bites, hot beverages, special bun, bubble tea etc.. Hot flask parcel tea facility is available. Nominal rate and courteous service."
+        },
+        {
+          "name": "The Artist Cyclops",
+          "stars": "1",
+          "description": "Worst beverages. Ordered coffee and lemon tea with honey. Both were pathetic."
+        },
+        {
+          "name": "Janardhan Gardas",
+          "stars": "5",
+          "description": ""
+        },
+        {
+          "name": "Subung Daimari",
+          "stars": "2",
+          "description": ""
+        },
+        {
+          "name": "allan smith",
+          "stars": "5",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "name": "Cafe Dolce Milano",
+      "address": "Shop number -F/2 First Floor, VJ Mart, S No.38/1, Kelambakkam - Vandalur Rd, opp. VIT Chennai, Keelakottaiyur, Melakottaiyur, Chennai, Tamil Nadu 600127, India",
+      "rank": 3,
+      "description": "A cafe in the Kelambakkam area noted for its cosy ambience.",
+      "lat": 12.840435,
+      "long": 80.1524189,
+      "rating": 4.6,
+      "category": "cafe",
+      "tags": [
+        "chill",
+        "near vit chennai",
+        "cafe",
+        "cosy ambience"
+      ],
+      "geocode_precision": "ROOFTOP",
+      "place_id": "ChIJuwsUueVZUjoRcTzP93UzxQg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cafe+Dolce+Milano%2C+Shop+number+-F%2F2+First+Floor%2C+VJ+Mart%2C+S+No.38%2F1%2C+Kelambakkam+-+Vandalur+Rd%2C+opp.+VIT+Chennai%2C+Keelakottaiyur%2C+Melakottaiyur%2C+Chennai%2C+Tamil+Nadu+600127%2C+India&query_place_id=ChIJuwsUueVZUjoRcTzP93UzxQg",
+      "source_urls": [
+        "https://www.instagram.com/popular/cafe-near-kelambakkam"
+      ],
+      "price_level": "$$",
+      "opening_hours": "Monday: 11:00 AM – 11:30 PM | Tuesday: 11:00 AM – 11:30 PM | Wednesday: 11:00 AM – 11:30 PM | Thursday: 11:00 AM – 11:30 PM | Friday: 11:00 AM – 11:30 PM | Saturday: 11:00 AM – 11:30 PM | Sunday: 11:00 AM – 11:30 PM",
+      "phone": "095144 84844",
+      "pros": [
+        "Cosy ambience",
+        "Nice, cozy ambience",
+        "Good butter garlic prawn, ramen, hot chocolate, and pasta",
+        "Games available (PS5, Jenga, Uno)",
+        "Considerate owner and good portion sizes"
+      ],
+      "cons": [
+        "Service needs improvement",
+        "Disappointing mac and cheese and below-average fries",
+        "Overly sweet chocolate milkshake",
+        "7% service fee charged"
+      ],
+      "images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wif4wXzdA8OkAfDZsx_rvGMEgbIR-7wS5hGxqXon2IHLV6VNpXEDyBnsypSewv0nuTfM3mto9TXtDtS3IlqD7BEy9MfoAag_gVqcjWv5oliPN_Csev2A1Uo0CaNQ3bJgCBuUE1GSaDxHiFc=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjKBaloxJXOnZ6X3h9_0StPje37GVLKU7sdZ6xDuyXW42KqFeqbKAc2ovBhWbfBO_xXN55_4Vp7GGZdWywPPZiTjXWM9wLGX02zM1Oj-KlJnkcrqaHku3LH7oWmlN7AjpP-46MH2DdRYPI0=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIj9c4foA28rMWyxhifKVbFVETVJAXrxsiPfI4E2SNYnXdKjR8x3f22xnp2bywIkmMDKbI6EuaSeWtzrQVPZBRSe_YwVXYjOqvuhc6eVg4bbEEIPAtCAL7guxM26Iay-Tp8hwsSR6FjysW=s4800-w800"
+      ],
+      "reviews": [
+        {
+          "name": "Sindhu R",
+          "stars": "4",
+          "description": "Very good ambience and service. Butter garlic prawn and Ramen are a must try. Nasi goreng was spicy and disappointed with mac and cheese. Milkshakes are delicious."
+        },
+        {
+          "name": "Abielash Khumar",
+          "stars": "4",
+          "description": "We went for lunch, for an Italian cafe nasi goreng was good. Pasta, mac and cheese were recommended, but their hot chocolate is a must try. Cheese cake was a good finisher.\n\nService needs to be improved. They have PS5, jenga and Uno for chilling and vibing with friends while you wait for your food."
+        },
+        {
+          "name": "Adarsh",
+          "stars": "5",
+          "description": "We had been thinking quite a while to check out Dolce Cafe Milano but never got a chance till last Sunday. We had done some grocery shopping in the afternoon when we decided to have a coffee and something to nibble. We finaaalixed on dolce cafe Milano and went there. It was bang on Kelambakkam-Vandalur road, right opposite to VIT Chennai gate but on the 1st floor (shopping complex). We found the ambience to be good and as it wasn’t crowded, got seats quickly.  We ordered hot chocolate, lychee mojito, cheese cakes and nachos. All of them were yummy (note: nachos isn’t like the originals but tasted good). We would definitely go again to try their other options (specifically  want to try their mains)."
+        },
+        {
+          "name": "naveen robins",
+          "stars": "3",
+          "description": "I expected too much to be frank. I tried the cafe on 15th March 2026.\n\nThe ambience is top notch.\nThe service is good.\nThere is a 7% service fee so dont need to tip.\n\nFood;\n\nFrench Fries 3/5 below average\nPizza Margherita 3/5 average\nMushroom cream soup 5/5 excellent\nWhite sauce pasta 5/5 excellent\nKit Kat milk shake 3/5 it was ok\nChocolate Milk shake 2/5 too much sugar - cut throat.\n\n15% discount was given but food for the price didnt match my expectations.\n\nJohnas bistro or Buns and roses charges similarly for much better quality.\n\nCan improve a lot food wise.\n\nHard to visit again."
+        },
+        {
+          "name": "Dr. Jedidiah Fredrick Abisheg",
+          "stars": "5",
+          "description": "Definitely one of the better cafe’s in this part of the city\n\nLocated right opposite VIT, this cafe has a nice cozy ambiance\n\nThe owner was very considerate and kind\n\nThe food was really good and tasty.. portion sizes did justice to the price!!"
+        }
+      ]
+    },
+    {
+      "name": "Cafe Manana",
+      "address": "38, 21st St, L Block, Annanagar East, Chennai, Tamil Nadu 600102, India",
+      "rank": 4,
+      "description": "A chill, aesthetic cafe located in Anna Nagar, Chennai.",
+      "lat": 13.0910677,
+      "long": 80.2248894,
+      "rating": 4.4,
+      "category": "cafe",
+      "tags": [
+        "chill",
+        "cafe",
+        "aesthetic"
+      ],
+      "geocode_precision": "ROOFTOP",
+      "place_id": "ChIJi5voK1BlUjoRkahFkW4FvBU",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cafe+Manana%2C+38%2C+21st+St%2C+L+Block%2C+Annanagar+East%2C+Chennai%2C+Tamil+Nadu+600102%2C+India&query_place_id=ChIJi5voK1BlUjoRkahFkW4FvBU",
+      "source_urls": [
+        "https://www.instagram.com/popular/amethyst-cafe-menu-prices"
+      ],
+      "price_level": "$$",
+      "opening_hours": "Monday: 11:00 AM – 11:00 PM | Tuesday: 11:00 AM – 11:00 PM | Wednesday: 11:00 AM – 11:00 PM | Thursday: 11:00 AM – 11:00 PM | Friday: 12:00 – 2:00 AM, 11:00 AM – 2:00 AM | Saturday: 11:00 AM – 2:00 AM | Sunday: 11:00 AM – 2:00 AM",
+      "phone": "073050 54611",
+      "pros": [
+        "Chill and aesthetic vibe",
+        "Delicious food with good vegetarian options",
+        "Must-try hot chocolate and coriander coconut soup",
+        "Lovely, pleasant ambience"
+      ],
+      "cons": [
+        "Slow, laid-back service at times",
+        "Slightly high prices",
+        "Spartan interior lacking cozy chairs"
+      ],
+      "images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WhqtDcu19-YxkhDtNgIL0nbsUOc4tvrUkxdX1R-PUZM0Hud1rWQSEHtkE2-UFFdfwlaXj-820k3AjhVhRc4zv6AiwzZRzXX0TNBw-yY9slME9R88_ab9qPCTA3rHeOT_qv0NGCV=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnA-unEkKMcTYkYgD5yiKAlENIJmRkiVu9QMX3mD3MXd-QBimPziiHmeUfj2Op-WlPzNMPa0bIjVoh82lq8IMGr_1RaiGgHP1NojCsSZKMRK60jRghBAAlXH_sfFmh_93qq8D4=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXzALgoIU43H88hYGnx_0ECUtd40uOEeMRn6qbfEdqcro-R7WICDarPO5UeHCCxkJbBrVCNmmVWHlxdSGLcLzJ3PmB20V2gllQoj66biF8ycqj62e_qTKoMOBOssu-o0RgJyYWVY4svtKH=s4800-w800"
+      ],
+      "reviews": [
+        {
+          "name": "Kris",
+          "stars": "4",
+          "description": "⭐⭐⭐⭐\n\nA wonderful dining experience at Café Mañana, Anna Nagar! As a vegetarian, I was delighted with the variety and quality of the food. I tried the Paneer Tikka, Ravioli, pizzas. Cauliflower crostini (I think) and drinks, and everything was absolutely delicious.\n\nThe sauce served with the Paneer Tikka and Ravioli were mind-blowing—full of flavour and beautifully prepared. The pizzas were excellent as well, and the drinks complemented the meal perfectly.\n\nI also really enjoyed the ambiance—comfortable, stylish and welcoming. What impressed me even more was their thoughtful umbrella service on a rainy day, which was such a nice touch and showed genuine attention to customers.\n\nOverall, a fantastic place for vegetarians and anyone who appreciates great food, a lovely atmosphere and excellent service. Highly recommended!"
+        },
+        {
+          "name": "Bravo Anshaz",
+          "stars": "4",
+          "description": "Cafe Manana has a lovely ambience, good food, and one of the best hot chocolates in town! Their hot chocolate is my absolute favourite as of now and definitely a must-try. The overall experience is nice, and it’s a great place to relax and enjoy some good food. However, the service could be improved, as it feels a bit slow and laid-back at times. The prices are also slightly on the higher side compared to similar cafes. Overall, a good place with great food and amazing hot chocolate, but there is some room for improvement in service and pricing."
+        },
+        {
+          "name": "Jerina J",
+          "stars": "4",
+          "description": "A decent cafe in Anna Nagar and that too close to my place. I am super thrilled. The space did look spartan and aesthetically lacking but it was pleasant. Would have loved a bit more cozy chairs to enjoy their good food, but you cant get it all sometimes.\nI had the coriander coconut soup which was surprisingly loaded with flavour and was comforting. It is a must try. Their chicken sandwich came with house fries that were just the right side of crispy and tasty. Amazing. The white sauce mushroom pasta was just right - not too cheesy, greasy or heavy. It was flavourful and tasty. We ended with crispy, light churros that went down in a jiffy.\nI would recommend this place definitely. I hope the service and the food quality is maintained."
+        },
+        {
+          "name": "Priya Kannan",
+          "stars": "5",
+          "description": "Loved it entirely. No complaints.\nCereal killer prawns, miso grilled fish, caramalized onion ravioli with add-on chicken, hot chocolate with marshmallows are our tries and all are recommendations as well♥️"
+        },
+        {
+          "name": "Mitu",
+          "stars": "4",
+          "description": "I've visited Manana multiple times, bringing along different sets of friends, and one thing that's been consistent is that everyone seems to agree it's a place they'd happily revisit.\n\nI've tried their peri peri fries, mushroom pizza, cauliflower croquettes, zucchini pizza and chicken parm sandwich. The chicchini pizza is a personal favourite, but the chicken parm sandwich is absolutely to die for. Their matcha is also easily one of the best in the city.\n\nThe ambience deserves a mention too. It's calm, thoughtfully put together and makes for a really nice place to spend time.\n\nOverall, Manana has been consistently good across multiple visits, and it's one of those places that keeps making it back onto our list."
+        }
+      ]
+    },
+    {
+      "name": "Frullati Cafe",
+      "address": "Rajiv Gandhi Salai, near Indian oil Pump, Kittu Nagar, Chennai, Kelambakkam, Tamil Nadu 603103, India",
+      "rank": 5,
+      "description": "A cafe near Kelambakkam focusing on coffee, desserts, and continental dishes with free Wi-Fi and parking.",
+      "lat": 12.783020800000001,
+      "long": 80.21879070000001,
+      "rating": 3.9,
+      "category": "cafe",
+      "tags": [
+        "near vit chennai",
+        "cafe",
+        "free wifi",
+        "parking"
+      ],
+      "geocode_precision": "ROOFTOP",
+      "place_id": "ChIJmbCTpoNRUjoRL_0fDlSyn6o",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Frullati+Cafe%2C+Rajiv+Gandhi+Salai%2C+near+Indian+oil+Pump%2C+Kittu+Nagar%2C+Chennai%2C+Kelambakkam%2C+Tamil+Nadu+603103%2C+India&query_place_id=ChIJmbCTpoNRUjoRL_0fDlSyn6o",
+      "source_urls": [
+        "https://www.instagram.com/popular/cafe-near-kelambakkam"
+      ],
+      "price_level": "$",
+      "opening_hours": "Monday: 4:00 AM – 11:30 PM | Tuesday: 4:00 AM – 11:30 PM | Wednesday: 4:00 AM – 11:30 PM | Thursday: 4:00 AM – 11:30 PM | Friday: 4:00 AM – 11:30 PM | Saturday: 4:00 AM – 11:30 PM | Sunday: 4:00 AM – 11:30 PM",
+      "phone": "089218 29069",
+      "pros": [
+        "Free Wi-Fi",
+        "Parking available",
+        "Delicious special burger, fresh drinks, and snacks",
+        "Cozy ambiance great for hanging out",
+        "Excellent and prompt staff service"
+      ],
+      "cons": [
+        "Very low chicken quantity in plate shawarma",
+        "Incorrect beverage preparation (mixed orange and sweet lime juice)",
+        "Overpriced, average-tasting chicken nuggets"
+      ],
+      "images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgBMuHZuBTnzM1S_xrkbZZ3N8Us5B2r8SnyqH9LKQY_DyGfz1YZEWhDr9Gb0kZ2AGZOrbnXaR3qbY5JWj33LOTG9KqKoREhcKkM8aYD4iGR8yMDH9ArA3gfxtVf3VE9CTm_86E=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgRpbFawPuE0UDVHMaHMZeQrbgq3ycvaRVTMtBMUf4lg5zuhgkGhK5m1BCHzIzAhEBcGpTbXM2TSmBH3QoVg0dbuIVNXo7QPXx1wl-MpBqFXqdeqKWLGWXQgYQNRqlU57WGApiD=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wis48517zpTjNweqML8oCoZTBMZ-tEQBBd218lL-h_KA9FcA7foU-z5Pbew2aoVT40x1GvoBFbFwNMgNnvQpNZ2NuW77Eyr9qCwD3VNocuZKYTF9kyIN4aXJc2IL-Im3uuI1UTU=s4800-w800"
+      ],
+      "reviews": [
+        {
+          "name": "Rafeek Kodinhi",
+          "stars": "5",
+          "description": "\"Had a wonderful experience at Frilati Cafe in Chennai! The food was absolutely delicious, but their special burger was definitely the star of the show—super juicy, flavorful, and cooked to perfection. The cozy ambiance and great service made the visit even better. Highly recommended for food lovers looking for a great spot in Chennai!\""
+        },
+        {
+          "name": "Karikalan",
+          "stars": "1",
+          "description": "Don't order the food here.\ni ordered plate shawarma.\ni got 2 rotties but the chicken quantity is very low...really.. very cheating.\n💯💯 don't order here🤬🤬...\nThen.. i will complaint against the hotel!!!"
+        },
+        {
+          "name": "Muniraj M",
+          "stars": "2",
+          "description": "I ordered an orange juice for my child and received a juice that was a mix of orange and sweet lime instead 😠. The incorrect preparation of the beverage was truly displeasing, and my experience was utterly unsatisfactory 👎, leaving me completely let down 😞."
+        },
+        {
+          "name": "Shahla Pallattil",
+          "stars": "5",
+          "description": "Amazing experience..... The drinks and snacks are super fresh and delicious. The ambiance is cozy and perfect for hanging out with friends. Excellent and prompt service from the staff."
+        },
+        {
+          "name": "Saravanan N",
+          "stars": "1",
+          "description": "Tried the chicken nuggets here and had a disappointing experience. Before ordering, I checked the price with the billing person, and he gave a long explanation about using “high-quality products” and so on. But honestly, the taste and quality felt very average—nothing special.\n\nI’ve had similar chicken nuggets in many other outlets where they charge around ₹70–₹90 for the same quantity and comparable quality. Here, they charged around ₹130, which feels overpriced for what you get.\n\nThe pricing doesn’t match the actual value. Expectation was high based on their explanation, but the product didn’t justify it.\n\nOverall: Average food, overpriced for the quality. Would think twice before ordering again."
+        }
+      ]
+    }
+  ]
+}

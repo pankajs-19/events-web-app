@@ -1,0 +1,92 @@
+[
+  {
+    "id": "evt-we-go-outing",
+    "title": "We Go Outing!!",
+    "creatorName": "Karthik",
+    "groupName": "Hostel Gang",
+    "dateLabel": "Sat, Jan 9 · 5:00 PM",
+    "locationName": "Besant Nagar, Chennai",
+    "address": "2nd Avenue, Besant Nagar, Chennai, Tamil Nadu 600090",
+    "coordinates": {
+      "latitude": 13.0002,
+      "longitude": 80.2667
+    },
+    "description": "Finally escaping the weekend slump, come grab coffee and walk by the beach with us.",
+    "imageUrl": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "evt-midnight-chai",
+    "title": "Late Night Drive & Chai",
+    "creatorName": "Arjun",
+    "groupName": "College Squad",
+    "dateLabel": "Fri, Jan 8 · 10:30 PM",
+    "locationName": "Adyar, Chennai",
+    "address": "1st Main Rd, Gandhi Nagar, Adyar, Chennai, Tamil Nadu 600020",
+    "coordinates": {
+      "latitude": 13.0067,
+      "longitude": 80.2518
+    },
+    "description": "Spontaneous chai and bun maska run before everyone gets busy next week.",
+    "imageUrl": "https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "evt-community-table",
+    "title": "The Community Table",
+    "creatorName": "Priya",
+    "groupName": "Madras Supper Club",
+    "dateLabel": "Every Thu · 7:00 PM",
+    "locationName": "Nungambakkam, Chennai",
+    "address": "Khader Nawaz Khan Rd, Nungambakkam, Chennai, Tamil Nadu 600006",
+    "coordinates": {
+      "latitude": 13.0604,
+      "longitude": 80.2512
+    },
+    "description": "Come grab dinner and hang out with a few friendly faces over good coffee.",
+    "imageUrl": "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "evt-biryani-catchup",
+    "title": "Biryani + Catchup pls",
+    "creatorName": "Rohit",
+    "groupName": "Office Survivors",
+    "dateLabel": "Sun, Jan 10 · 1:30 PM",
+    "locationName": "Alwarpet, Chennai",
+    "address": "TTK Road, Alwarpet, Chennai, Tamil Nadu 600018",
+    "coordinates": {
+      "latitude": 13.0335,
+      "longitude": 80.2565
+    },
+    "description": "It's been way too long, let's eat properly and complain about Monday.",
+    "imageUrl": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "evt-acoustic-roast",
+    "title": "Sunset Acoustic & Pour-Over",
+    "creatorName": "Meera",
+    "groupName": "Chennai Indie Collective",
+    "dateLabel": "Sat, Jan 16 · 6:00 PM",
+    "locationName": "Mylapore, Chennai",
+    "address": "Santhome High Rd, Mylapore, Chennai, Tamil Nadu 600004",
+    "coordinates": {
+      "latitude": 13.0339,
+      "longitude": 80.2764
+    },
+    "description": "Bringing a guitar and grabbing pour-overs, pull up whenever you're free.",
+    "imageUrl": "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "evt-boardgame-night",
+    "title": "Uno, Catan & Too Much Pizza",
+    "creatorName": "Sneha",
+    "groupName": "Weekend Crew",
+    "dateLabel": "Sun, Jan 17 · 5:30 PM",
+    "locationName": "Velachery, Chennai",
+    "address": "4th Main Rd, Velachery West, Chennai, Tamil Nadu 600042",
+    "coordinates": {
+      "latitude": 12.9825,
+      "longitude": 80.2192
+    },
+    "description": "Hosting boardgames till late so don't flake and bring snacks if you can.",
+    "imageUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80"
+  }
+]

@@ -7,11 +7,16 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 export default function RootLayout() {
   useEffect(() => {
-    if (
-      Platform.OS !== 'web' ||
-      typeof window === 'undefined' ||
-      !('serviceWorker' in navigator)
-    ) {
+    if (Platform.OS !== 'web' || typeof window === 'undefined') {
+      return;
+    }
+
+    // Initialize Vercel Web Analytics on web
+    void import('@vercel/analytics').then(({ inject }) => {
+      inject();
+    });
+
+    if (!('serviceWorker' in navigator)) {
       return;
     }
 
